@@ -1,3 +1,8 @@
 ### Navigation
 [Home](https://github.com/FSpitzner/Breakout/wiki)<br/>
-[Code-Dokumentation](https://github.com/FSpitzner/Breakout/wiki/Code-Dokumentation)
+<details><summary>Code-Dokumentation</summary>
+[Code Home](https://github.com/FSpitzner/Breakout/wiki/Code-Dokumentation)
+
+Doku-Links hier!
+
+</details>

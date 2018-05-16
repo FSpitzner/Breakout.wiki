@@ -1,6 +1,6 @@
 ## Trigger
 <br>
-### Beschreibung
+### Beschreibung <br>
 Dies ist die Grundlegende Klasse _Trigger_ von welcher alle im Projekt verwendeten Trigger-Klassen erben. Diese Klasse wird nicht direkt verwendet sondern ausschließlich als Grundlage für verwendbare Trigger.<br>
 
 ### Globale Variablen

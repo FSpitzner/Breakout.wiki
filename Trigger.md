@@ -1,7 +1,7 @@
 ## Trigger
 
 ### Beschreibung
-Dies ist die grundlegende Klasse _Trigger_ von welcher alle im Projekt verwendeten Trigger-Klassen erben. Diese Klasse wird nicht direkt verwendet sondern ausschließlich als Grundlage für verwendbare Trigger.<br>
+Dies ist die grundlegende Klasse _Trigger_ von welcher alle im Projekt verwendeten Trigger-Klassen erben. Diese Klasse wird nicht direkt verwendet sondern dient ausschließlich als Grundlage für verwendbare Trigger.<br>
 
 ### Globale Variablen
 * triggerType, string **Protected**<br>
